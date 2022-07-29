@@ -11,7 +11,7 @@
 
 # Compile Pytorch
 
-- Clone and move to [pytorch](Resources#Pytorch%20Caffe2) folder
+- Clone and move to [pytorch v1.12.0](https://github.com/pytorch/pytorch/tree/v1.12.0-rc8) folder
 - `mamba install astunparse numpy ninja pyyaml setuptools cmake cffi typing_extensions future six requests dataclasses`
 - `mamba install mkl mkl-include`
 - `export CMAKE_PREFIX_PATH=${CONDA_PREFIX:-"$(dirname $(which conda))/../"}`
