@@ -10,3 +10,9 @@ See [[the setup page|Environment setup]]
 cd experiments/operator_breakdown
 python sweep_p.py
 ```
+
+## See the results
+
+Raw results are in the `raw_data` subfolder.
+
+Graphs are in the `pdf` and `png` subfolders.
