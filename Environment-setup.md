@@ -16,3 +16,6 @@
 - `mamba install mkl mkl-include`
 - `export CMAKE_PREFIX_PATH=${CONDA_PREFIX:-"$(dirname $(which conda))/../"}`
 - `BUILD_CAFFE2=1 USE_NATIVE_ARCH=1 python setup.py install`
+
+The "all opts" benchmarks is compiled with
+- `USE_MKLDNN=1 BUILD_CAFFE2=1 USE_NATIVE_ARCH=1 USE_DISTRIBUTED=1 USE_MPI=1 MKL=OMP BLAS=MKL MKLDNN_CPU_RUNTIME=OMP`
